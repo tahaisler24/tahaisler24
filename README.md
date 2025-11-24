@@ -11,8 +11,6 @@
 
 - 🤝 I’m looking for help with **Advanced Malware Analysis & Reverse Engineering**
 
-- 👨‍💻 All of my projects are available at [https://github.com/tahaisler24](https://github.com/tahaisler24)
-
 - 💬 Ask me about **Python Automation, Network Protocols (TCP/IP) and Linux Systems**
 
 - 📫 How to reach me **omartahaisler755@gmail.com**
@@ -28,4 +26,5 @@
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=tahaisler24&show_icons=true&locale=en&layout=compact" alt="tahaisler24" /></p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tahaisler24&show_icons=true&locale=en" alt="tahaisler24" /></p>
+
 
